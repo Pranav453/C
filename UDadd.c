@@ -1,0 +1,11 @@
+#include<stdio.h>
+int  addition(int a, int b);
+void main() {
+int a=10,b=20;
+int sum = addition(a,b);
+printf("%d + %d = %d",a,b,sum);
+}
+int addition(int a,int b){
+int sum=a+b;
+return sum;
+}
